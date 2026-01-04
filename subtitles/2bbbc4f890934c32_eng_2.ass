@@ -1,0 +1,426 @@
+[Script Info]
+Title: English (US)
+ScaledBorderAndShadow: yes
+Original Script: kodansha  [http://www.crunchyroll.com/user/kodansha]
+Original Translation: 
+Original Editing: 
+Original Timing: 
+Synch Point: 
+Script Updated By: 
+Update Details: 
+ScriptType: v4.00+
+Collisions: Normal
+PlayResX: 640
+PlayResY: 360
+Timer: 0.0000
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name,Fontname,Fontsize,PrimaryColour,SecondaryColour,OutlineColour,BackColour,Bold,Italic,Underline,Strikeout,ScaleX,ScaleY,Spacing,Angle,BorderStyle,Outline,Shadow,Alignment,MarginL,MarginR,MarginV,Encoding
+Style: Default,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,1,2,0010,0010,0018,1
+Style: top,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,1,8,0010,0010,0018,0
+Style: italics,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,-1,0,0,100,100,0,0,1,2,1,2,0010,0010,0018,0
+Style: italicstop,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,-1,0,0,100,100,0,0,1,2,1,8,0010,0010,0018,0
+Style: flashback,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00400000,&H00400000,0,0,0,0,100,100,0,0,1,2,1,2,0010,0010,0018,1
+Style: flashback italics,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00400000,&H00400000,0,-1,0,0,100,100,0,0,1,2,1,2,0010,0010,0018,1
+Style: flashbacktop,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00400000,&H00400000,0,0,0,0,100,100,0,0,1,2,1,8,0020,0020,0018,0
+Style: flashbackitalicstop,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00400000,&H00400000,0,-1,0,0,100,100,0,0,1,2,1,8,0010,0010,0018,0
+Style: overlap,Trebuchet MS,24,&H007FD3F2,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,1,2,0010,0010,0018,0
+Style: overlaptop,Trebuchet MS,24,&H007FD3F2,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,1,8,0010,0010,0018,0
+Style: overlap italics,Trebuchet MS,24,&H007FD3F2,&H000000FF,&H00000000,&H00000000,0,-1,0,0,100,100,0,0,1,2,1,2,0010,0010,0018,0
+Style: main,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,1,2,0010,0010,0018,1
+Style: Narration,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000050,&H00000050,0,-1,0,0,100,100,0,0,1,2,1,8,0010,0010,0018,1
+Style: sign_generic,Arial,20,&H00000000,&H000000FF,&H00FFFFFF,&H00000000,0,0,0,0,100,100,0,0,1,2,0,2,0010,0010,0010,1
+
+[Events]
+Format: Layer,Start,End,Style,Name,MarginL,MarginR,MarginV,Effect,Text
+Dialogue: 0,0:00:00.47,0:00:06.48,sign_generic,Title,0000,0000,0000,,{\b1\c&H2B19DC&\bord1.5\3c&HF5F5F5&\fade(450,450)\fs14\an7\pos(299.714,294.345)}Episode 10:
+Dialogue: 0,0:00:00.47,0:00:06.48,sign_generic,Title,0000,0000,0000,,{\b1\c&H2B19DC&\bord1.5\3c&HF5F5F5&\fade(450,450)\fs21\an7\pos(388.426,277.861)}Clover's Back in Action!
+Dialogue: 0,0:00:11.84,0:00:13.28,Default,Marina,0000,0000,0000,,This feels great!
+Dialogue: 0,0:00:13.81,0:00:16.53,Default,Yuke,0000,0000,0000,,If you're gonna climb up there, \Nbe careful you don't fall.
+Dialogue: 0,0:00:16.53,0:00:18.62,Default,Marina,0000,0000,0000,,It's so much fun, too!
+Dialogue: 0,0:00:18.62,0:00:21.29,Default,Marina,0000,0000,0000,,I'm so excited to be going \Nto Duna with all of you!
+Dialogue: 0,0:00:21.63,0:00:24.08,Default,Silk,0000,0000,0000,,Marina, this isn't a game.
+Dialogue: 0,0:00:24.08,0:00:25.42,Default,Silk,0000,0000,0000,,It's a mission.
+Dialogue: 0,0:00:25.42,0:00:27.40,Default,Marina,0000,0000,0000,,I know that...
+Dialogue: 0,0:00:27.40,0:00:30.01,Default,Marina,0000,0000,0000,,But it's still exciting!
+Dialogue: 0,0:00:30.01,0:00:32.42,Default,Marina,0000,0000,0000,,Both the mission to explore a new dungeon
+Dialogue: 0,0:00:32.42,0:00:34.64,Default,Marina,0000,0000,0000,,and the two-week journey to Duna!
+Dialogue: 0,0:00:34.64,0:00:35.93,Default,Marina,0000,0000,0000,,You guys agree, don't you?
+Dialogue: 0,0:00:35.93,0:00:38.40,Default,Silk,0000,0000,0000,,Well, I mean...
+Dialogue: 0,0:00:38.40,0:00:40.68,Default,Nene,0000,0000,0000,,To be honest, I'm super hyped!
+Dialogue: 0,0:00:41.01,0:00:43.77,Default,Rain,0000,0000,0000,,You think the artifact bazaar will be there?
+Dialogue: 0,0:00:43.77,0:00:45.13,Default,Yuke,0000,0000,0000,,I'm not sure.
+Dialogue: 0,0:00:45.13,0:00:47.53,Default,Yuke,0000,0000,0000,,Salmutaria, the nation that borders Duna,
+Dialogue: 0,0:00:47.53,0:00:49.78,Default,Yuke,0000,0000,0000,,is particularly big on alchemy.
+Dialogue: 0,0:00:49.78,0:00:53.44,Default,Yuke,0000,0000,0000,,They may be importing the \Nlatest artifacts from there.
+Dialogue: 0,0:00:53.44,0:00:56.95,Default,Rain,0000,0000,0000,,Really? Now I'm getting kind of excited, too.
+Dialogue: 0,0:00:57.19,0:01:00.11,Default,Marina,0000,0000,0000,,Yeah! As long as we're going, let's enjoy it!
+Dialogue: 0,0:01:00.11,0:01:03.33,Default,Marina,0000,0000,0000,,A city I've never been \Nto and a new dungeon...
+Dialogue: 0,0:01:03.67,0:01:05.42,Default,Marina,0000,0000,0000,,I wonder what's waiting there!
+Dialogue: 0,0:01:17.09,0:01:24.06,sign_generic,Title,0000,0000,0000,,{\an8\b1\fnGeorgia\fs18\blur2\bord1.5\c&H331F18&\3c&HCBCBCB&}I Left My A-Rank Party to Help My Former \NStudents Reach the Dungeon Depths
+Dialogue: 0,0:02:39.01,0:02:40.34,sign_generic,Text,0000,0000,0000,,{\fs10\bord1\pos(354.319,248.113)\c&HFEFEFE&\3c&H051716&\fade(1,200)\b1}Duna, the Trade City
+Dialogue: 0,0:02:39.01,0:02:40.34,sign_generic,Text,0000,0000,0000,,{\an8\bord1\c&HF9F9F4&\3c&H060E08&\fs10\pos(232,131)\fade(0,200)\b1}Finis, the Adventure City
+Dialogue: 0,0:02:40.34,0:02:46.52,sign_generic,Text,0000,0000,0000,,{\an8\bord2\c&HF9F9F4&\3c&H060E08&\fade(400,0)}Finis, the Adventure City
+Dialogue: 0,0:02:48.77,0:02:51.77,sign_generic,Text,0000,0000,0000,,{\an8\bord2\c&HF9F9F4&\3c&H060E08&}Finis, the Adventure City
+Dialogue: 0,0:02:53.77,0:02:56.28,sign_generic,Text,0000,0000,0000,,{\an8\bord2\c&HF9F9F4&\3c&H060E08&}Finis, the Adventure City
+Dialogue: 0,0:02:58.53,0:03:00.99,sign_generic,Text,0000,0000,0000,,{\an8\bord2\c&HF9F9F4&\3c&H060E08&}Finis, the Adventure City
+Dialogue: 0,0:03:04.99,0:03:06.99,sign_generic,Text,0000,0000,0000,,{\an8\bord2\c&HF9F9F4&\3c&H060E08&}Duna, the Trade City
+Dialogue: 0,0:03:11.00,0:03:13.50,sign_generic,Text,0000,0000,0000,,{\an8\bord2\c&HF9F9F4&\3c&H060E08&}Duna, the Trade City
+Dialogue: 0,0:03:15.75,0:03:17.76,sign_generic,Text,0000,0000,0000,,{\an8\bord2\c&HF9F9F4&\3c&H060E08&)}Duna, the Trade City
+Dialogue: 0,0:03:19.76,0:03:22.22,sign_generic,Text,0000,0000,0000,,{\an8\bord2\c&HF9F9F4&\3c&H060E08&\pos(320,35)}Duna, the Trade City
+Dialogue: 0,0:03:23.97,0:03:26.47,sign_generic,Text,0000,0000,0000,,{\an8\bord2\c&H000400&\3c&HFDFCFC&\b1}Duna, the Trade City
+Dialogue: 0,0:03:34.19,0:03:36.54,Default,Marina,0000,0000,0000,,Wow, what a lively place!
+Dialogue: 0,0:03:36.54,0:03:37.52,Default,Marina,0000,0000,0000,,What's going on?
+Dialogue: 0,0:03:38.12,0:03:40.28,Default,Marina,0000,0000,0000,,Yuke, is that a restaurant?
+Dialogue: 0,0:03:40.28,0:03:43.78,Default,Yuke,0000,0000,0000,,That's... a Salmutarian café, I think.
+Dialogue: 0,0:03:44.28,0:03:46.53,Default,Marina,0000,0000,0000,,Wow! What do they serve there?
+Dialogue: 0,0:03:46.88,0:03:49.84,Default,Yuke,0000,0000,0000,,Well, Salmutaria's specialty \Nwould be... let's see...
+Dialogue: 0,0:03:49.84,0:03:51.89,Default,Yuke,0000,0000,0000,,Three-eyed Frog liver, dripping with blood,
+Dialogue: 0,0:03:51.89,0:03:54.31,Default,Yuke,0000,0000,0000,,served with Madara Swamp slugs \Nso fresh, they're still squirming...
+Dialogue: 0,0:03:54.31,0:03:55.04,Default,Marina,0000,0000,0000,,Ugh...
+Dialogue: 0,0:03:55.67,0:03:59.21,Default,Yuke,0000,0000,0000,,I'm kidding. It's real, decent food.
+Dialogue: 0,0:03:59.21,0:04:01.22,Default,Yuke,0000,0000,0000,,Want to go check it out while we're in town?
+Dialogue: 0,0:04:01.22,0:04:02.80,Default,Marina,0000,0000,0000,,Yeah! I can't wait!
+Dialogue: 0,0:04:02.80,0:04:05.08,Default,Yuke,0000,0000,0000,,We'll look for artifacts while we're at it.
+Dialogue: 0,0:04:05.08,0:04:05.93,Default,Rain,0000,0000,0000,,Yeah.
+Dialogue: 0,0:04:06.20,0:04:09.16,Default,Yuke,0000,0000,0000,,Looks like there are a lot \Nof stalls and food places.
+Dialogue: 0,0:04:09.16,0:04:11.33,Default,Yuke,0000,0000,0000,,They do call this the Trade City.
+Dialogue: 0,0:04:11.33,0:04:14.58,Default,Yuke,0000,0000,0000,,We might get to try rare foods \Nwe've never seen before.
+Dialogue: 0,0:04:14.58,0:04:17.69,Default,Silk,0000,0000,0000,,You're quite the gourmand, after all.
+Dialogue: 0,0:04:18.03,0:04:20.69,Default,Yuke,0000,0000,0000,,I mean, nothing beats good food, right?
+Dialogue: 0,0:04:21.07,0:04:22.95,Default,Rain,0000,0000,0000,,There are a lot of adventurers.
+Dialogue: 0,0:04:23.40,0:04:26.88,Default,Yuke,0000,0000,0000,,Word of the new dungeon \Nmust have gotten around.
+Dialogue: 0,0:04:26.88,0:04:29.80,Default,Yuke,0000,0000,0000,,Looks like there are even \Nsome from other countries.
+Dialogue: 0,0:04:29.80,0:04:30.95,Default,Rain,0000,0000,0000,,You can tell?
+Dialogue: 0,0:04:31.40,0:04:33.71,Default,Yuke,0000,0000,0000,,See how some of them are dressed differently?
+Dialogue: 0,0:04:34.00,0:04:37.34,Default,Yuke,0000,0000,0000,,Those cloaks are Salmutarian attire.
+Dialogue: 0,0:04:37.34,0:04:39.25,Default,Yuke,0000,0000,0000,,The patterns and colors have meaning.
+Dialogue: 0,0:04:39.25,0:04:41.46,Default,Yuke,0000,0000,0000,,They tell you what areas \Nand families they come from.
+Dialogue: 0,0:04:41.46,0:04:42.88,Default,Rain,0000,0000,0000,,Oh, I get it.
+Dialogue: 0,0:04:42.88,0:04:44.47,Default,Marina,0000,0000,0000,,They're really pretty cloaks!
+Dialogue: 0,0:04:44.96,0:04:49.41,Default,Yuke,0000,0000,0000,,Salmutaria is a nation with very \Nstrong feudalistic tendencies,
+Dialogue: 0,0:04:49.41,0:04:52.22,Default,Yuke,0000,0000,0000,,so hierarchies and lineages \Nare really important to them.
+Dialogue: 0,0:04:52.77,0:04:55.68,Default,Yuke,0000,0000,0000,,The jobs they're allowed to take \Ndepend on their social status,
+Dialogue: 0,0:04:55.68,0:04:58.73,Default,Yuke,0000,0000,0000,,and it's all managed by \Nindividual households.
+Dialogue: 0,0:04:58.73,0:05:01.46,Default,Marina,0000,0000,0000,,So those people back there were a family?
+Dialogue: 0,0:05:01.46,0:05:04.72,Default,Yuke,0000,0000,0000,,They were wearing kilts with the \Nsame pattern, so yeah, probably.
+Dialogue: 0,0:05:04.72,0:05:07.63,Default,Silk,0000,0000,0000,,Those kilts were so pretty.
+Dialogue: 0,0:05:07.63,0:05:09.24,Default,Silk,0000,0000,0000,,I wonder where they sell them...
+Dialogue: 0,0:05:09.66,0:05:12.06,Default,Marina,0000,0000,0000,,Could we make things like that for ourselves?
+Dialogue: 0,0:05:12.06,0:05:13.00,Default,Yuke,0000,0000,0000,,Things like what?
+Dialogue: 0,0:05:13.28,0:05:15.87,Default,Marina,0000,0000,0000,,Matching cloaks and armbands and stuff!
+Dialogue: 0,0:05:15.87,0:05:18.58,Default,Silk,0000,0000,0000,,That might be a good idea.
+Dialogue: 0,0:05:18.58,0:05:19.88,Default,Rain,0000,0000,0000,,Yeah. Matching.
+Dialogue: 0,0:05:20.22,0:05:22.00,Default,Yuke,0000,0000,0000,,Oh, yeah... Good point.
+Dialogue: 0,0:05:22.00,0:05:24.31,Default,Yuke,0000,0000,0000,,Something like that might be good to have.
+Dialogue: 0,0:05:24.31,0:05:25.86,Default,Yuke,0000,0000,0000,,I'll think of something.
+Dialogue: 0,0:05:25.86,0:05:26.84,Default,Marina,0000,0000,0000,,Yay!
+Dialogue: 0,0:05:26.84,0:05:28.19,Default,Silk,0000,0000,0000,,I look forward to it!
+Dialogue: 0,0:05:28.19,0:05:29.14,Default,Rain,0000,0000,0000,,Me, too.
+Dialogue: 0,0:05:29.61,0:05:32.27,Default,Yuke,0000,0000,0000,,Let's see... Since we have the chance,
+Dialogue: 0,0:05:32.27,0:05:36.33,Default,Yuke,0000,0000,0000,,I could use alchemy to add some magical \Neffect to them, making them artifacts,
+Dialogue: 0,0:05:36.33,0:05:38.42,Default,Yuke,0000,0000,0000,,so they'll have a practical use...
+Dialogue: 0,0:05:38.42,0:05:40.91,Default,Rain,0000,0000,0000,,Yuke's cooking up some plot again.
+Dialogue: 0,0:05:40.91,0:05:43.15,Default,Yuke,0000,0000,0000,,Huh? Ah... I couldn't help myself.
+Dialogue: 0,0:05:43.52,0:05:45.90,Default,Nene,0000,0000,0000,,I can see the Adventurer's Guild!
+Dialogue: 0,0:05:50.12,0:05:52.62,sign_generic,Text,0000,0000,0000,,{\b1\bord1.5\fade(350,1)\fs28.5\an8\3c&HE8E8E8&\pos(320,270.373)}Duna Adventurer's Guild
+Dialogue: 0,0:05:57.28,0:05:59.64,Default,Yuke,0000,0000,0000,,Silk and I will go meet with the guild master.
+Dialogue: 0,0:05:59.64,0:06:01.52,Default,Yuke,0000,0000,0000,,The rest of you can relax at the pub.
+Dialogue: 0,0:06:01.52,0:06:03.00,Default,Marina,0000,0000,0000,,Okay. And...
+Dialogue: 0,0:06:03.33,0:06:05.13,Default,Nene,0000,0000,0000,,We'll gather some intel, too!
+Dialogue: 0,0:06:05.44,0:06:09.84,Default,Yuke,0000,0000,0000,,Right. The rumors and chatter you hear \Nin pubs can be surprisingly useful.
+Dialogue: 0,0:06:09.84,0:06:11.05,Default,Rain,0000,0000,0000,,We're on it.
+Dialogue: 0,0:06:11.05,0:06:13.15,Default,Yuke,0000,0000,0000,,Don't get too carried away.
+Dialogue: 0,0:06:13.15,0:06:14.21,Default,Yuke,0000,0000,0000,,Well, let's go.
+Dialogue: 0,0:06:14.21,0:06:15.14,Default,Silk,0000,0000,0000,,Right.
+Dialogue: 0,0:06:22.00,0:06:24.05,top,Maniella,0000,0000,0000,,I'm Guild Master Maniella.
+Dialogue: 0,0:06:23.69,0:06:25.90,sign_generic,Text,0000,0000,0000,,{\b1\bord1.5\fade(350,1)\fs25\an7\3c&HE8E8E8&\pos(168.347,215.433)}Duna Adventurers' Guild \NGuild Master Maniella
+Dialogue: 0,0:06:24.05,0:06:25.90,top,Maniella,0000,0000,0000,,Good to meet you.
+Dialogue: 0,0:06:26.20,0:06:30.76,Default,Yuke,0000,0000,0000,,I'm Yuke Feldio, leader of \Nthe C-rank party Clover.
+Dialogue: 0,0:06:30.76,0:06:33.75,Default,Silk,0000,0000,0000,,I'm its subleader, Silk Amberwood.
+Dialogue: 0,0:06:33.75,0:06:35.29,Default,Silk,0000,0000,0000,,It's a pleasure to meet you.
+Dialogue: 0,0:06:35.29,0:06:38.34,Default,Maniella,0000,0000,0000,,I love to see young people\N with proper manners.
+Dialogue: 0,0:06:38.34,0:06:41.04,Default,Maniella,0000,0000,0000,,Got the details of the quest \Nin your heads already?
+Dialogue: 0,0:06:41.41,0:06:43.54,Default,Yuke,0000,0000,0000,,Benwood has given us the gist of it.
+Dialogue: 0,0:06:43.89,0:06:46.94,Default,Silk,0000,0000,0000,,There are a few additional \Ndetails we'd like to confirm.
+Dialogue: 0,0:06:46.94,0:06:49.05,Default,Silk,0000,0000,0000,,What shall we do in the way \Nof mapping the dungeon?
+Dialogue: 0,0:06:49.05,0:06:52.96,Default,Maniella,0000,0000,0000,,You can if you want, but it's \Nnot required for the job.
+Dialogue: 0,0:06:52.96,0:06:56.68,Default,Maniella,0000,0000,0000,,We'll hear from people who make a living \Ndoing that once the event's over.
+Dialogue: 0,0:06:56.68,0:06:59.69,Default,Silk,0000,0000,0000,,And regarding any items or \Nmonster materials we find...
+Dialogue: 0,0:07:00.08,0:07:02.64,Default,Maniella,0000,0000,0000,,Generally speaking, they're yours to keep.
+Dialogue: 0,0:07:02.64,0:07:06.91,Default,Maniella,0000,0000,0000,,But we will check over everything \Nyou bring back and put it on a list.
+Dialogue: 0,0:07:06.91,0:07:09.45,Default,Maniella,0000,0000,0000,,Can't guarantee you won't find \Nanything dangerous, after all.
+Dialogue: 0,0:07:10.88,0:07:14.83,Default,Maniella,0000,0000,0000,,Hey, now. Don't go shooting \Nappraising looks at your elders.
+Dialogue: 0,0:07:15.23,0:07:18.16,Default,Maniella,0000,0000,0000,,Are you wondering how I could tell?
+Dialogue: 0,0:07:18.16,0:07:20.25,Default,Maniella,0000,0000,0000,,Call it the wisdom of old age.
+Dialogue: 0,0:07:20.25,0:07:24.84,Default,Maniella,0000,0000,0000,,That said, you're correct to be \Nwary of someone you've never met.
+Dialogue: 0,0:07:25.15,0:07:29.59,Default,Maniella,0000,0000,0000,,Especially when you're leading a \Nbunch of beauties like this around.
+Dialogue: 0,0:07:31.10,0:07:33.59,Default,Yuke,0000,0000,0000,,I apologize for my rude behavior.
+Dialogue: 0,0:07:33.59,0:07:35.14,Default,Maniella,0000,0000,0000,,It's all good.
+Dialogue: 0,0:07:35.14,0:07:38.60,Default,Maniella,0000,0000,0000,,Starting today, we'll be \Nbusiness partners for a while.
+Dialogue: 0,0:07:38.90,0:07:40.98,Default,Maniella,0000,0000,0000,,We oughta get along, right?
+Dialogue: 0,0:07:42.10,0:07:45.11,Default,Maniella,0000,0000,0000,,So? When are you going in?
+Dialogue: 0,0:07:45.44,0:07:46.77,Default,Yuke,0000,0000,0000,,Well...
+Dialogue: 0,0:07:49.37,0:07:52.37,Default,Silk,0000,0000,0000,,We'd like to recover from our \Njourney first, then prepare,
+Dialogue: 0,0:07:52.37,0:07:54.11,Default,Silk,0000,0000,0000,,and enter the dungeon on the third day.
+Dialogue: 0,0:07:54.11,0:07:55.94,Default,Maniella,0000,0000,0000,,Good decision.
+Dialogue: 0,0:07:55.94,0:07:59.33,Default,Maniella,0000,0000,0000,,I can see why you're Benwood's favorites.
+Dialogue: 0,0:07:59.33,0:08:00.00,Default,Yuke,0000,0000,0000,,Huh?
+Dialogue: 0,0:08:00.37,0:08:03.18,Default,Maniella,0000,0000,0000,,Benwood and I go way back, you know.
+Dialogue: 0,0:08:03.18,0:08:05.96,Default,Maniella,0000,0000,0000,,You really don't know who I am?
+Dialogue: 0,0:08:05.96,0:08:09.28,Default,Maniella,0000,0000,0000,,I used to be a member of Anubis.
+Dialogue: 0,0:08:09.28,0:08:09.76,Default,Yuke,0000,0000,0000,,What?!
+Dialogue: 0,0:08:09.76,0:08:13.32,Default,Maniella,0000,0000,0000,,I was the first one to set \Nfoot on the deepest level
+Dialogue: 0,0:08:13.32,0:08:15.85,Default,Maniella,0000,0000,0000,,of Achromatic Darkness, I'll have you know.
+Dialogue: 0,0:08:16.75,0:08:21.02,Default,Maniella,0000,0000,0000,,In other words, your uncle, \NSaga, was a buddy of mine.
+Dialogue: 0,0:08:22.89,0:08:26.76,Default,Maniella,0000,0000,0000,,So let's see what you're made of, Yuke.
+Dialogue: 0,0:08:26.76,0:08:29.43,Default,Yuke,0000,0000,0000,,P-Please be gentle with me...
+Dialogue: 0,0:08:29.43,0:08:30.65,Default,Maniella,0000,0000,0000,,Also...
+Dialogue: 0,0:08:30.65,0:08:31.62,Default,Maniella,0000,0000,0000,,Here.
+Dialogue: 0,0:08:35.32,0:08:40.00,Default,Maniella,0000,0000,0000,,Your party came here for a mission. \NFeels wrong to make you hunt for lodging.
+Dialogue: 0,0:08:40.00,0:08:43.01,Default,Maniella,0000,0000,0000,,I had the guild arrange something for you.
+Dialogue: 0,0:08:43.01,0:08:44.96,Default,Maniella,0000,0000,0000,,Just follow that map.
+Dialogue: 0,0:08:45.41,0:08:48.64,Default,Yuke,0000,0000,0000,,Thank you for doing all this.
+Dialogue: 0,0:08:48.64,0:08:49.96,Default,Silk,0000,0000,0000,,Thank you!
+Dialogue: 0,0:09:02.41,0:09:03.61,Default,Yuke,0000,0000,0000,,Were you nervous?
+Dialogue: 0,0:09:03.61,0:09:04.98,Default,Silk,0000,0000,0000,,Yes, extremely.
+Dialogue: 0,0:09:05.45,0:09:10.19,Default,Silk,0000,0000,0000,,It's just like you to be able to handle \Na conversation like that so calmly.
+Dialogue: 0,0:09:10.19,0:09:12.18,Default,Yuke,0000,0000,0000,,I was nervous, too.
+Dialogue: 0,0:09:12.18,0:09:14.24,Default,Yuke,0000,0000,0000,,Her presence was just overwhelming.
+Dialogue: 0,0:09:14.53,0:09:17.58,Default,Silk,0000,0000,0000,,And she even arranged lodging for us.
+Dialogue: 0,0:09:17.58,0:09:21.71,Default,Yuke,0000,0000,0000,,Since she went to the trouble, \Nwe should gratefully accept the offer.
+Dialogue: 0,0:09:21.71,0:09:24.25,Default,Silk,0000,0000,0000,,It's a big help since we don't know the city.
+Dialogue: 0,0:09:34.13,0:09:37.12,Default,Marina,0000,0000,0000,,I'll only say this one more time:\N Get out of here!
+Dialogue: 0,0:09:37.12,0:09:38.01,Default,Marina,0000,0000,0000,,Right now!
+Dialogue: 0,0:09:38.01,0:09:40.00,Default,AdventurerA,0000,0000,0000,,That's it! Fight 'em!
+Dialogue: 0,0:09:40.00,0:09:42.14,Default,AdventurerB,0000,0000,0000,,You got this, girlies!
+Dialogue: 0,0:09:43.27,0:09:44.14,Default,Yuke,0000,0000,0000,,What's going on, Marina?!
+Dialogue: 0,0:09:44.42,0:09:46.52,Default,Marina,0000,0000,0000,,Yuke! These guys are...
+Dialogue: 0,0:09:54.32,0:09:56.15,Default,Yuke,0000,0000,0000,,They're speaking Salmutarian?
+Dialogue: 0,0:09:56.15,0:09:59.18,Default,Nene,0000,0000,0000,,They tried to force us to pour their drinks!
+Dialogue: 0,0:09:59.18,0:10:00.53,Default,Yuke,0000,0000,0000,,Oh...
+Dialogue: 0,0:10:00.98,0:10:08.04,sign_generic,Yuke/Text,0000,0000,0000,,{\pos(320,303.735)\c&HF6F7FA&\3c&H050102&\fade(300,1)}These women... are my... wives, love... I love them every night.
+Dialogue: 0,0:10:12.24,0:10:13.71,Default,Marina,0000,0000,0000,,What did you say?
+Dialogue: 0,0:10:13.71,0:10:17.03,Default,Yuke,0000,0000,0000,,"They're all my precious \Nfamily and companions."
+Dialogue: 0,0:10:17.03,0:10:18.80,Default,Yuke,0000,0000,0000,,I think I got it right...
+Dialogue: 0,0:10:21.80,0:10:23.64,Default,AdventurerC,0000,0000,0000,,Aw, it's over already?
+Dialogue: 0,0:10:23.64,0:10:25.20,Default,AdventurerD,0000,0000,0000,,Let's get back to drinkin'.
+Dialogue: 0,0:10:25.20,0:10:27.06,Default,AdventurerE,0000,0000,0000,,That was a fun little show.
+Dialogue: 0,0:10:27.44,0:10:30.28,Default,Yuke,0000,0000,0000,,They could've stopped those guys \Ninstead of just watching...
+Dialogue: 0,0:10:30.28,0:10:31.31,Default,Silk,0000,0000,0000,,Are you all right?
+Dialogue: 0,0:10:31.59,0:10:35.08,Default,Marina,0000,0000,0000,,Yeah. They tried to touch \Nmy shoulder a little,
+Dialogue: 0,0:10:35.08,0:10:37.27,Default,Marina,0000,0000,0000,,but Rain saved me with her magic.
+Dialogue: 0,0:10:37.27,0:10:40.63,Default,Rain,0000,0000,0000,,I shouldn't have held back.
+Dialogue: 0,0:10:40.63,0:10:42.48,Default,Nene,0000,0000,0000,,Those bastards.
+Dialogue: 0,0:10:42.48,0:10:45.45,Default,Nene,0000,0000,0000,,I was this close to slicing their throats.
+Dialogue: 0,0:10:45.45,0:10:48.71,Default,Yuke,0000,0000,0000,,Those guys should be thanking me, I guess.
+Dialogue: 0,0:10:51.55,0:10:55.40,Default,Yuke,0000,0000,0000,,Salmutaria is a country where men \Ntraditionally dominate women.
+Dialogue: 0,0:10:55.40,0:10:58.00,Default,Yuke,0000,0000,0000,,In their homeland, women are only allowed
+Dialogue: 0,0:10:58.00,0:11:00.76,Default,Yuke,0000,0000,0000,,to have children and help with the housework.
+Dialogue: 0,0:11:00.76,0:11:03.22,Default,Yuke,0000,0000,0000,,They're treated as human property.
+Dialogue: 0,0:11:03.22,0:11:04.88,Default,Marina,0000,0000,0000,,That's not right!
+Dialogue: 0,0:11:04.88,0:11:06.18,Default,Nene,0000,0000,0000,,It's too weird!
+Dialogue: 0,0:11:06.75,0:11:11.45,Default,Yuke,0000,0000,0000,,I agree, but that's the kind \Nof country Salmutaria is.
+Dialogue: 0,0:11:11.45,0:11:14.56,Default,Marina,0000,0000,0000,,Why did they end up just leaving, then?
+Dialogue: 0,0:11:14.56,0:11:16.96,Default,Silk,0000,0000,0000,,That's a good question.
+Dialogue: 0,0:11:16.96,0:11:21.70,Default,Silk,0000,0000,0000,,If they saw us as assets, they \Ncould have been more aggressive.
+Dialogue: 0,0:11:22.00,0:11:25.95,Default,Yuke,0000,0000,0000,,In Salmutaria, religious belief \Nand the law are tied together.
+Dialogue: 0,0:11:25.95,0:11:29.08,Default,Yuke,0000,0000,0000,,There are some very harsh \Npunishments for breaking the law.
+Dialogue: 0,0:11:29.08,0:11:30.33,Default,Rain,0000,0000,0000,,Such as?
+Dialogue: 0,0:11:30.72,0:11:33.84,Default,Yuke,0000,0000,0000,,They're dealt punishment equal \Nto the crime they committed.
+Dialogue: 0,0:11:33.84,0:11:37.34,Default,Yuke,0000,0000,0000,,If those guys had... \Nsorry to put it this way...
+Dialogue: 0,0:11:37.94,0:11:41.06,Default,Yuke,0000,0000,0000,,If they'd taken you, my property, away from me,
+Dialogue: 0,0:11:41.06,0:11:45.22,Default,Yuke,0000,0000,0000,,they couldn't complain if their property was \Ntaken from them in the name of their god.
+Dialogue: 0,0:11:45.47,0:11:46.82,Default,Marina,0000,0000,0000,,I get it!
+Dialogue: 0,0:11:46.82,0:11:51.10,Default,Marina,0000,0000,0000,,So you were asserting your ownership of us?
+Dialogue: 0,0:11:51.42,0:11:53.75,Default,Yuke,0000,0000,0000,,The nuance isn't quite the same, but yeah.
+Dialogue: 0,0:11:53.75,0:11:57.39,Default,Yuke,0000,0000,0000,,I only studied Salmutarian \Nonce a few years ago,
+Dialogue: 0,0:11:57.39,0:11:59.86,Default,Yuke,0000,0000,0000,,but since they left, \NI guess they got the message.
+Dialogue: 0,0:12:01.20,0:12:02.67,Default,Yuke,0000,0000,0000,,What's up, Marina?
+Dialogue: 0,0:12:02.67,0:12:06.24,Default,Marina,0000,0000,0000,,Hey, Yuke! We really should \Nmake matching gear!
+Dialogue: 0,0:12:06.24,0:12:11.00,Default,Marina,0000,0000,0000,,Then those guys will understand \Nthat we belong to you, right?
+Dialogue: 0,0:12:11.00,0:12:12.91,Default,Yuke,0000,0000,0000,,"Belong" to me?
+Dialogue: 0,0:12:12.91,0:12:14.98,Default,Yuke,0000,0000,0000,,I get what you're saying,
+Dialogue: 0,0:12:14.98,0:12:18.48,Default,Yuke,0000,0000,0000,,but I wish you wouldn't phrase it in \Nways that will cause misunderstandings.
+Dialogue: 0,0:12:18.48,0:12:21.26,Default,Yuke,0000,0000,0000,,I get it, though. I'll come up \Nwith something as soon as I can.
+Dialogue: 0,0:12:23.53,0:12:26.58,Default,Rain,0000,0000,0000,,Hey, Yuke, can I say one thing?
+Dialogue: 0,0:12:26.58,0:12:27.26,Default,Yuke,0000,0000,0000,,What?
+Dialogue: 0,0:12:27.76,0:12:30.52,Default,Rain,0000,0000,0000,,Your Salmutarian wasn't quite right.
+Dialogue: 0,0:12:30.84,0:12:33.89,Default,Yuke,0000,0000,0000,,Huh? Then... what did I say?
+Dialogue: 0,0:12:35.20,0:12:36.02,Default,Yuke,0000,0000,0000,,Rain?
+Dialogue: 0,0:12:43.03,0:12:45.53,sign_generic,Text,0000,0000,0000,,{\b1\bord1.5\fade(550,1)\fs21.5\an8\3c&HE8E8E8&\pos(320,270)}The Singing Fawn
+Dialogue: 0,0:12:45.83,0:12:47.28,Default,Fina,0000,0000,0000,,Hi there!
+Dialogue: 0,0:12:47.28,0:12:49.53,Default,Fina,0000,0000,0000,,Welcome to The Singing Fawn!
+Dialogue: 0,0:12:49.53,0:12:51.82,Default,Fina,0000,0000,0000,,I'm Fina, the owner.
+Dialogue: 0,0:12:51.82,0:12:55.79,Default,Fina,0000,0000,0000,,I'll be taking care of you for \Nthe duration of your stay.
+Dialogue: 0,0:12:56.16,0:12:57.87,Default,Yuke,0000,0000,0000,,I appreciate it.
+Dialogue: 0,0:12:57.87,0:13:01.67,Default,Yuke,0000,0000,0000,,I'm Yuke Feldio, the leader of Clover.
+Dialogue: 0,0:13:01.96,0:13:04.08,Default,Fina,0000,0000,0000,,Yes, I know you.
+Dialogue: 0,0:13:04.08,0:13:06.68,Default,Fina,0000,0000,0000,,I'm actually a fan of Clover.
+Dialogue: 0,0:13:06.68,0:13:09.41,Default,Yuke,0000,0000,0000,,Th-Thank you.
+Dialogue: 0,0:13:09.41,0:13:11.48,Default,Silk,0000,0000,0000,,This place is amazing.
+Dialogue: 0,0:13:12.18,0:13:15.09,Default,Silk,0000,0000,0000,,The spirits here are incredibly stable.
+Dialogue: 0,0:13:15.09,0:13:18.16,Default,Silk,0000,0000,0000,,I feel as if I'm in a forest sanctuary.
+Dialogue: 0,0:13:18.16,0:13:19.31,Default,Silk,0000,0000,0000,,I wonder why...
+Dialogue: 0,0:13:19.31,0:13:21.19,Default,Rain,0000,0000,0000,,It feels calming somehow.
+Dialogue: 0,0:13:21.19,0:13:24.99,Default,Marina,0000,0000,0000,,Doesn't it? I feel like \NI'm just visiting family!
+Dialogue: 0,0:13:25.81,0:13:28.73,Default,Fina,0000,0000,0000,,I'm so happy to hear you say that.
+Dialogue: 0,0:13:28.73,0:13:32.53,Default,Fina,0000,0000,0000,,Oh, and all your needs will \Nbe covered by the guild,
+Dialogue: 0,0:13:32.53,0:13:34.51,Default,Fina,0000,0000,0000,,so you don't need to pay for anything.
+Dialogue: 0,0:13:34.51,0:13:36.08,Default,Marina,0000,0000,0000,,Even meals?!
+Dialogue: 0,0:13:36.08,0:13:41.54,Default,Fina,0000,0000,0000,,Yes. You're welcome to eat as \Nmuch as you'd like, Marina.
+Dialogue: 0,0:13:41.54,0:13:45.51,Default,Fina,0000,0000,0000,,I saw how you ate in the \NAchromatic Darkness stream.
+Dialogue: 0,0:13:46.41,0:13:48.01,Default,Marina,0000,0000,0000,,I'm so embarrassed!
+Dialogue: 0,0:13:48.01,0:13:51.01,Default,Marina,0000,0000,0000,,I gotta make sure Camerat doesn't \Nrecord me eating anymore...
+Dialogue: 0,0:13:51.01,0:13:56.08,Default,Fina,0000,0000,0000,,This inn is reserved for your party's \Nexclusive use during the mission period,
+Dialogue: 0,0:13:56.08,0:13:58.32,Default,Fina,0000,0000,0000,,so please make yourselves comfortable.
+Dialogue: 0,0:13:58.32,0:14:00.02,Default,Fina,0000,0000,0000,,Although it won't be for very long,
+Dialogue: 0,0:14:00.02,0:14:03.97,Default,Fina,0000,0000,0000,,I'll do my best to make \Nthis place feel like home.
+Dialogue: 0,0:14:03.97,0:14:05.28,Default,Silk,0000,0000,0000,,It's reserved just for us?
+Dialogue: 0,0:14:05.76,0:14:06.49,Default,Fina,0000,0000,0000,,Yes.
+Dialogue: 0,0:14:06.49,0:14:11.05,Default,Fina,0000,0000,0000,,If you'll pardon my saying so, I assumed you \Nwouldn't want lots of other people around,
+Dialogue: 0,0:14:11.05,0:14:13.29,Default,Fina,0000,0000,0000,,so I took the liberty of \Nclosing it to the public.
+Dialogue: 0,0:14:13.68,0:14:16.32,Default,Silk,0000,0000,0000,,Um... Thank you for that.
+Dialogue: 0,0:14:16.32,0:14:20.04,Default,Silk,0000,0000,0000,,I've never been here before, \Nso I did feel a bit concerned.
+Dialogue: 0,0:14:20.56,0:14:22.54,Default,Yuke,0000,0000,0000,,Allow me to thank you, too.
+Dialogue: 0,0:14:22.86,0:14:26.36,Default,Fina,0000,0000,0000,,You can use whichever rooms \Nyou like on the second floor.
+Dialogue: 0,0:14:26.36,0:14:27.81,Default,Fina,0000,0000,0000,,And...
+Dialogue: 0,0:14:27.81,0:14:31.05,Default,Fina,0000,0000,0000,,If you don't mind, I'd like to show \Nyou this inn's main attraction.
+Dialogue: 0,0:14:31.54,0:14:32.58,Default,Yuke,0000,0000,0000,,Main attraction?
+Dialogue: 0,0:14:35.68,0:14:38.31,Default,Yuke,0000,0000,0000,,Is this... a rooftop garden?
+Dialogue: 0,0:14:40.08,0:14:41.19,Default,Nene,0000,0000,0000,,Wait, is this...
+Dialogue: 0,0:14:41.71,0:14:42.94,Default,Nene,0000,0000,0000,,a hot spring?!
+Dialogue: 0,0:14:43.24,0:14:45.55,Default,Fina,0000,0000,0000,,Yes, it certainly is.
+Dialogue: 0,0:14:47.85,0:14:50.78,Default,Fina,0000,0000,0000,,It can relieve your exhaustion, and \Nit's good for your skin, as well.
+Dialogue: 0,0:14:51.10,0:14:52.28,Default,Rain,0000,0000,0000,,A hot spring?
+Dialogue: 0,0:14:52.28,0:14:54.47,Default,Silk,0000,0000,0000,,So this is one of those?
+Dialogue: 0,0:14:54.47,0:14:56.54,Default,Yuke,0000,0000,0000,,Nene, what is a hot spring?
+Dialogue: 0,0:14:56.54,0:14:59.62,Default,Nene,0000,0000,0000,,Well, um... it's like a bath.
+Dialogue: 0,0:14:59.62,0:15:01.54,Default,Nene,0000,0000,0000,,The hot water comes up from underground.
+Dialogue: 0,0:15:01.92,0:15:05.52,Default,Yuke,0000,0000,0000,,Wouldn't hot water from \Nunderground boil you alive?
+Dialogue: 0,0:15:05.52,0:15:08.89,Default,Nene,0000,0000,0000,,I guess there are some things \Neven you don't know, huh?
+Dialogue: 0,0:15:08.89,0:15:10.43,Default,Nene,0000,0000,0000,,What about the rest of you?
+Dialogue: 0,0:15:10.43,0:15:12.24,Default,Rain,0000,0000,0000,,I've never seen one.
+Dialogue: 0,0:15:12.24,0:15:13.26,Default,Marina,0000,0000,0000,,Same.
+Dialogue: 0,0:15:13.26,0:15:15.06,Default,Silk,0000,0000,0000,,I haven't, either.
+Dialogue: 0,0:15:15.06,0:15:18.13,Default,Nene,0000,0000,0000,,In that case, we should all get in together!
+Dialogue: 0,0:15:18.13,0:15:19.98,Default,Nene,0000,0000,0000,,Then you won't feel afraid!
+Dialogue: 0,0:15:22.06,0:15:24.44,Default,Marina,0000,0000,0000,,Th-This feels so good.
+Dialogue: 0,0:15:24.80,0:15:26.90,Default,Silk,0000,0000,0000,,I'm in heaven.
+Dialogue: 0,0:15:27.44,0:15:30.74,Default,Silk,0000,0000,0000,,Gosh, did I just say "heaven"?
+Dialogue: 0,0:15:30.74,0:15:33.82,Default,Silk,0000,0000,0000,,It just spilled out so naturally.
+Dialogue: 0,0:15:33.82,0:15:36.71,Default,Nene,0000,0000,0000,,This is a hot spring! They're the best!
+Dialogue: 0,0:15:36.71,0:15:38.33,Default,Marina,0000,0000,0000,,It's pure bliss.
+Dialogue: 0,0:15:42.61,0:15:45.34,Default,Marina,0000,0000,0000,,An amazing hot spring \Nfollowed by a tasty meal...
+Dialogue: 0,0:15:45.76,0:15:48.38,Default,Marina,0000,0000,0000,,I wish I could live here forever!
+Dialogue: 0,0:15:48.75,0:15:51.25,Default,Silk,0000,0000,0000,,You know we can't do that.
+Dialogue: 0,0:15:51.25,0:15:53.76,Default,Silk,0000,0000,0000,,But I understand how you feel.
+Dialogue: 0,0:15:54.14,0:15:56.39,Default,Nene,0000,0000,0000,,It soaks into every fiber of your body!
+Dialogue: 0,0:15:57.72,0:15:58.64,Default,Rain,0000,0000,0000,,Delicious.
+Dialogue: 0,0:16:00.02,0:16:02.88,Default,Fina,0000,0000,0000,,Marina, would you care for seconds?
+Dialogue: 0,0:16:02.88,0:16:04.31,Default,Marina,0000,0000,0000,,Yes, please!
+Dialogue: 0,0:16:04.31,0:16:05.10,Default,Fina,0000,0000,0000,,Sure!
+Dialogue: 0,0:16:07.27,0:16:09.28,sign_generic,Text,0000,0000,0000,,{\b1\bord1.5\fade(550,1)\fs25\an8\3c&HE8E8E8&\pos(320,270)}Day 2
+Dialogue: 0,0:16:09.76,0:16:12.40,Default,Yuke,0000,0000,0000,,We'll be entering the new dungeon tomorrow,
+Dialogue: 0,0:16:12.40,0:16:14.78,Default,Yuke,0000,0000,0000,,so we're holding this meeting \Nto go over some things.
+Dialogue: 0,0:16:15.28,0:16:18.02,Default,Yuke,0000,0000,0000,,The dungeon Clover will be visiting this time
+Dialogue: 0,0:16:18.02,0:16:21.98,Default,Yuke,0000,0000,0000,,is the new dungeon that's been \Ndiscovered on the bank of Lake Ryne,
+Dialogue: 0,0:16:21.98,0:16:23.16,Default,Yuke,0000,0000,0000,,near the trading city of Duna.
+Dialogue: 0,0:16:23.61,0:16:28.13,Default,Silk,0000,0000,0000,,The plan is to proceed as we did \Nwhen we visited Achromatic Darkness.
+Dialogue: 0,0:16:28.13,0:16:32.42,Default,Silk,0000,0000,0000,,We'll livestream the quest while attempting \Nto conquer as many floors as possible.
+Dialogue: 0,0:16:32.42,0:16:35.92,Default,Yuke,0000,0000,0000,,That said, once we get as \Nfar as the fifth floor,
+Dialogue: 0,0:16:35.92,0:16:38.01,Default,Yuke,0000,0000,0000,,chances are good it'll \Nbe opened to the public.
+Dialogue: 0,0:16:38.01,0:16:40.68,Default,Yuke,0000,0000,0000,,So that will be our first goal.
+Dialogue: 0,0:16:40.68,0:16:45.20,Default,Silk,0000,0000,0000,,The only information we have now is that \Nthe first floor is an underground waterway.
+Dialogue: 0,0:16:45.20,0:16:46.71,Default,Silk,0000,0000,0000,,The rest is unknown.
+Dialogue: 0,0:16:46.71,0:16:48.63,Default,Silk,0000,0000,0000,,Based on the location,
+Dialogue: 0,0:16:48.63,0:16:50.69,Default,Silk,0000,0000,0000,,its monsters are likely to be things like
+Dialogue: 0,0:16:50.69,0:16:55.45,Default,Silk,0000,0000,0000,,aquatic species, rats, insects, and slimes.
+Dialogue: 0,0:16:55.45,0:16:59.57,Default,Silk,0000,0000,0000,,Also, this will be a race against \Nother parties to determine
+Dialogue: 0,0:16:59.57,0:17:01.08,Default,Silk,0000,0000,0000,,who can conquer the dungeon first.
+Dialogue: 0,0:17:01.08,0:17:03.71,Default,Nene,0000,0000,0000,,What are the other parties like?
+Dialogue: 0,0:17:04.12,0:17:06.46,Default,Yuke,0000,0000,0000,,The ones chosen by the kingdom to participate
+Dialogue: 0,0:17:06.79,0:17:09.92,Default,Yuke,0000,0000,0000,,are Fullbound, a B-rank party from Duna...
+Dialogue: 0,0:17:10.19,0:17:14.97,Default,Yuke,0000,0000,0000,,Misty, an up-and-coming B-rank \Nparty from the capital...
+Dialogue: 0,0:17:15.69,0:17:17.47,Default,Yuke,0000,0000,0000,,and our party, Clover.
+Dialogue: 0,0:17:18.06,0:17:20.19,Default,Yuke,0000,0000,0000,,As far as the race is concerned...
+Dialogue: 0,0:17:20.19,0:17:22.94,Default,Yuke,0000,0000,0000,,I'd like us to proceed without \Neven thinking about it.
+Dialogue: 0,0:17:22.94,0:17:25.89,Default,Silk,0000,0000,0000,,You mean we won't actively \Nparticipate in the race?
+Dialogue: 0,0:17:25.89,0:17:26.99,Default,Yuke,0000,0000,0000,,Right.
+Dialogue: 0,0:17:26.99,0:17:31.07,Default,Yuke,0000,0000,0000,,From our perspective, both other \Nparties are more experienced.
+Dialogue: 0,0:17:31.79,0:17:35.02,Default,Yuke,0000,0000,0000,,If we overreach in an attempt to catch \Nup to them, someone could get hurt.
+Dialogue: 0,0:17:35.02,0:17:38.82,Default,Yuke,0000,0000,0000,,We just need to be ourselves and \Ndo our job like we always do.
+Dialogue: 0,0:17:39.11,0:17:40.33,Default,All,0000,0000,0000,,Right!
+Dialogue: 0,0:17:40.33,0:17:42.18,Default,Yuke,0000,0000,0000,,Any questions so far?
+Dialogue: 0,0:17:42.18,0:17:42.98,Default,Marina,0000,0000,0000,,Me!
+Dialogue: 0,0:17:42.98,0:17:44.08,Default,Yuke,0000,0000,0000,,Yes, Marina.
+Dialogue: 0,0:17:44.08,0:17:47.21,Default,Marina,0000,0000,0000,,How far are we hoping \Nto get on our first run?
+Dialogue: 0,0:17:47.49,0:17:49.71,Default,Marina,0000,0000,0000,,What kind of pace should we take?
+Dialogue: 0,0:17:50.22,0:17:54.47,Default,Yuke,0000,0000,0000,,We'll prioritize reaching the stairs \Nto the second floor tomorrow,
+Dialogue: 0,0:17:54.47,0:17:57.35,Default,Yuke,0000,0000,0000,,and do a broad investigation of \Nthe first floor along the way.
+Dialogue: 0,0:17:57.35,0:17:58.47,Default,Marina,0000,0000,0000,,Broad?
+Dialogue: 0,0:17:58.80,0:18:04.12,Default,Yuke,0000,0000,0000,,The first five floors need to be investigated \Nbefore it can be opened to the public,
+Dialogue: 0,0:18:04.12,0:18:07.23,Default,Yuke,0000,0000,0000,,but we can figure out how expansive \Nand dangerous it is to, some extent,
+Dialogue: 0,0:18:07.23,0:18:09.60,Default,Yuke,0000,0000,0000,,by how big the first floor is \Nand what monsters are on it.
+Dialogue: 0,0:18:10.00,0:18:13.80,Default,Silk,0000,0000,0000,,There may be more than one stairway \Nto the second floor, too,
+Dialogue: 0,0:18:13.80,0:18:17.36,Default,Silk,0000,0000,0000,,so we want as much information \Non the first floor as we can get.
+Dialogue: 0,0:18:17.76,0:18:20.74,Default,Marina,0000,0000,0000,,So we should pace ourselves for a long haul!
+Dialogue: 0,0:18:20.74,0:18:23.06,Default,Yuke,0000,0000,0000,,Once we locate the area where the stairs are,
+Dialogue: 0,0:18:23.06,0:18:26.22,Default,Yuke,0000,0000,0000,,we'll have time to think \Nabout our next steps.
+Dialogue: 0,0:18:26.22,0:18:28.40,Default,Yuke,0000,0000,0000,,That's why finding the \Nstairs is our top priority.
+Dialogue: 0,0:18:28.40,0:18:30.45,Default,Marina,0000,0000,0000,,Right, just like always!
+Dialogue: 0,0:18:30.45,0:18:31.38,Default,Yuke,0000,0000,0000,,And Nene...
+Dialogue: 0,0:18:31.77,0:18:32.63,Default,Nene,0000,0000,0000,,Yes!
+Dialogue: 0,0:18:33.06,0:18:36.96,Default,Nene,0000,0000,0000,,I don't think we'll be able to use \NWind Priming inside this dungeon.
+Dialogue: 0,0:18:36.96,0:18:41.14,Default,Yuke,0000,0000,0000,,It's close to a lake, and when there's \Nflowing water nearby, it's less accurate.
+Dialogue: 0,0:18:41.14,0:18:42.64,Default,Nene,0000,0000,0000,,Understood.
+Dialogue: 0,0:18:42.94,0:18:47.77,Default,Yuke,0000,0000,0000,,So I'd like you to handle the \Nadvance precautions again.
+Dialogue: 0,0:18:48.35,0:18:51.03,Default,Nene,0000,0000,0000,,Roger! Just leave it to me!
+Dialogue: 0,0:18:51.03,0:18:52.15,Default,Nene,0000,0000,0000,,I'll nail it!
+Dialogue: 0,0:18:52.40,0:18:53.45,Default,Yuke,0000,0000,0000,,Good.
+Dialogue: 0,0:18:53.45,0:18:57.67,Default,Silk,0000,0000,0000,,So today, focus on making preparations \Nand getting plenty of rest,
+Dialogue: 0,0:18:57.67,0:18:59.28,Default,Silk,0000,0000,0000,,so you're ready for tomorrow.
+Dialogue: 0,0:18:59.28,0:19:00.41,Default,Three,0000,0000,0000,,Got it!
+Dialogue: 0,0:19:12.17,0:19:15.21,sign_generic,Text,0000,0000,0000,,{\b1\bord1.5\fade(550,550)\fs25\an8\3c&HE8E8E8&\pos(320,270)}Lake Ryne
+Dialogue: 0,0:19:20.66,0:19:23.14,Default,Maniella,0000,0000,0000,,The big cottage over there \Nis the command center.
+Dialogue: 0,0:19:23.57,0:19:27.30,Default,Maniella,0000,0000,0000,,People from the Royal Academy \Nare stationed there, too.
+Dialogue: 0,0:19:27.30,0:19:31.02,Default,Maniella,0000,0000,0000,,I'll be watching from in there \Nwhile you guys are in the dungeon.
+Dialogue: 0,0:19:31.51,0:19:33.77,Default,Yuke,0000,0000,0000,,Tablets actually work out here?
+Dialogue: 0,0:19:34.09,0:19:38.72,Default,Maniella,0000,0000,0000,,Apparently, those scholar types brought \Nsome artifact that makes them work.
+Dialogue: 0,0:19:38.72,0:19:41.35,Default,Maniella,0000,0000,0000,,I don't really get that kinda stuff,
+Dialogue: 0,0:19:41.35,0:19:43.16,Default,Maniella,0000,0000,0000,,but it sure makes things convenient.
+Dialogue: 0,0:19:43.47,0:19:46.78,Default,Marina,0000,0000,0000,,Hey, what's this dungeon called, anyway?
+Dialogue: 0,0:19:46.78,0:19:50.08,Default,Maniella,0000,0000,0000,,It doesn't have a name yet since \Nwe don't know what's in it.
+Dialogue: 0,0:19:50.08,0:19:53.23,Default,Marina,0000,0000,0000,,Oh... That's a little inconvenient.
+Dialogue: 0,0:19:53.23,0:19:56.79,Default,Maniella,0000,0000,0000,,Well, you might turn out to be the \Nadventurers who get to name it.
+Dialogue: 0,0:19:56.79,0:19:58.17,Default,Maniella,0000,0000,0000,,So do a good job!
+Dialogue: 0,0:19:58.69,0:19:59.80,Default,Marina,0000,0000,0000,,Name it?
+Dialogue: 0,0:19:59.80,0:20:02.30,Default,Silk,0000,0000,0000,,That's a tremendous honor!
+Dialogue: 0,0:20:02.30,0:20:05.43,Default,Nene,0000,0000,0000,,An adventurer couldn't ask for more!
+Dialogue: 0,0:20:05.82,0:20:09.31,Default,Yuke,0000,0000,0000,,That'd be pretty cool, but we \Ncan't push ourselves too hard.
+Dialogue: 0,0:20:09.80,0:20:10.57,Default,Marina,0000,0000,0000,,Right!
+Dialogue: 0,0:20:19.52,0:20:22.28,Default,Marina,0000,0000,0000,,It's been ages since we \Nwere last in a dungeon!
+Dialogue: 0,0:20:22.28,0:20:24.36,Default,Marina,0000,0000,0000,,Work hard with Mom and Dad, okay?
+Dialogue: 0,0:20:24.64,0:20:26.37,Default,Nene,0000,0000,0000,,I'm a little nervous.
+Dialogue: 0,0:20:28.62,0:20:31.25,Default,Silk,0000,0000,0000,,Mr. Feldio, everything's ready.
+Dialogue: 0,0:20:31.63,0:20:34.50,Default,Yuke,0000,0000,0000,,Okay, then, I'm starting up Camerat now.
+Dialogue: 0,0:20:36.75,0:20:38.52,Default,Camerat,0000,0000,0000,,Beginning stream.
+Dialogue: 0,0:20:40.10,0:20:42.48,italics,Yuke,0000,0000,0000,,Long time no see, everyone.
+Dialogue: 0,0:20:42.48,0:20:43.26,italics,Yuke,0000,0000,0000,,This is Clover.
+Dialogue: 0,0:20:43.60,0:20:45.26,Default,Pub CustomerA,0000,0000,0000,,Hey, it's Clover!
+Dialogue: 0,0:20:45.26,0:20:46.92,Default,Pub CustomerB,0000,0000,0000,,I guess they're finally back!
+Dialogue: 0,0:20:46.92,0:20:48.06,Default,Pub CustomerC,0000,0000,0000,,I've been waiting!
+Dialogue: 0,0:20:48.06,0:20:50.39,Default,Pub CustomerD,0000,0000,0000,,Oh, where are they? What dungeon?
+Dialogue: 0,0:20:50.72,0:20:53.64,italics,Marina,0000,0000,0000,,We're here on a mission to check \Nout a new dungeon in Duna!
+Dialogue: 0,0:20:54.08,0:20:56.65,italics,Silk,0000,0000,0000,,This is our first quest in some time. \NWe'll do our best.
+Dialogue: 0,0:20:56.65,0:21:00.83,italics,Marina,0000,0000,0000,,Apparently, it's been over ten years \Nsince a new dungeon was discovered!
+Dialogue: 0,0:21:00.83,0:21:02.53,italics,Nene,0000,0000,0000,,Be sure to cheer us on!
+Dialogue: 0,0:21:03.00,0:21:05.84,Default,Yuke,0000,0000,0000,,Time for the first quest since our comeback.
+Dialogue: 0,0:21:05.84,0:21:07.28,Default,Yuke,0000,0000,0000,,Let's have fun, but be careful.
+Dialogue: 0,0:21:10.14,0:21:11.29,Default,Five,0000,0000,0000,,Ready, set...
+Dialogue: 0,0:21:11.76,0:21:13.83,Default,Five,0000,0000,0000,,Clover!
+Dialogue: 0,0:22:45.05,0:22:50.05,sign_generic,Title,0000,0000,0000,,{\pos(320,140)\b1\c&H2B19DC&\bord1.5\3c&HF5F5F5&}The Capital Distorted by the Twilight
+Dialogue: 0,0:22:46.04,0:22:48.74,italics,Camerat,0000,0000,0000,,Next time, "The Capital \NDistorted by the Twilight."
+
+ 
